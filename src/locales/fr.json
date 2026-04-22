@@ -85,5 +85,161 @@
   "languages": {
     "en": "English",
     "fr": "Français"
+  },
+  "metrics": {
+    "badge": "Résultats Prouvés",
+    "title": "Des chiffres qui",
+    "titleHighlight": "changent la donne économique",
+    "fuelCostReduced": {
+      "label": "Réduction des Coûts de Carburant",
+      "desc": "Réduction moyenne sur toutes les flottes MATELEMATICS"
+    },
+    "accidentReduction": {
+      "label": "Réduction des Accidents",
+      "desc": "Moins d'incidents après 90 jours sur la plateforme"
+    },
+    "trackingAccuracy": {
+      "label": "Précision de Suivi",
+      "desc": "Précision de positionnement par fusion GPS + IA"
+    },
+    "efficiencyGain": {
+      "label": "Gain d'Efficacité",
+      "desc": "Amélioration globale de l'efficacité opérationnelle"
+    }
+  },
+  "valueProposition": {
+    "badge": "Pourquoi MATELEMATICS",
+    "title": "Ce n'est pas un logiciel de suivi.",
+    "titleHighlight": "C'est l'IA qui contrôle les flottes.",
+    "stats": [
+      {
+        "headline": "Réduire les coûts de carburant",
+        "highlight": "jusqu'à 30%",
+        "body": "L'optimisation des itinéraires par IA et la détection d'inactivité éliminent le carburant gaspillé dans toute votre flotte, instantanément."
+      },
+      {
+        "headline": "Prévenir les accidents",
+        "highlight": "avant qu'ils n'arrivent",
+        "body": "L'analyse en temps réel du comportement des conducteurs et les alertes prédictives arrêtent les incidents avant qu'ils n'atteignent la route."
+      },
+      {
+        "headline": "Suivre chaque véhicule",
+        "highlight": "avec précision IA",
+        "body": "99,9% de précision GPS avec détection d'anomalies IA signifie que vous savez toujours où sont vos actifs et pourquoi."
+      }
+    ]
+  },
+  "productEcosystem": {
+    "badge": "Modules de Plateforme",
+    "title": "Une plateforme IA modulaire",
+    "titleHighlight": "conçue pour les flottes d'entreprise",
+    "description": "Six modules d'intelligence profondément intégrés qui fonctionnent indépendamment ou comme une couche de commande unifiée.",
+    "products": [
+      {
+        "title": "Suivi de Flotte GPS IA",
+        "desc": "Précision au sous-mètre avec mises à jour de position en temps réel chaque seconde. L'IA détecte les schémas inhabituels, les arrêts non autorisés et les déviations d'itinéraire instantanément.",
+        "tag": "Core"
+      },
+      {
+        "title": "Intelligence du Comportement des Conducteurs",
+        "desc": "Les modèles d'apprentissage automatique notent chaque conducteur sur l'accélération, le freinage, les virages et la fatigue — déclenchant des alertes avant que le risque n'augmente.",
+        "tag": "IA Alimenté"
+      },
+      {
+        "title": "Système de Dashcam Intelligent",
+        "desc": "Caméras HD en cabine et orientées vers la route avec traitement IA edge. Marquage automatique d'incidents, détection de distraction du conducteur et coffre-fort de preuves cloud.",
+        "tag": "Vision IA"
+      },
+      {
+        "title": "IA de Maintenance Prédictive",
+        "desc": "Fusion de capteurs sur données OBD-II, bus CAN et télémétrie prédit les pannes mécaniques jusqu'à 30 jours à l'avance.",
+        "tag": "Prédictif"
+      },
+      {
+        "title": "Moteur d'Optimisation de Carburant",
+        "desc": "Surveillance de consommation de carburant en temps réel avec détection d'anomalies IA. Identifie le vol, l'inactivité excessive et les schémas de conduite inefficaces.",
+        "tag": "Économies"
+      },
+      {
+        "title": "Système d'Intelligence d'Itinéraire",
+        "desc": "Routage dynamique qui s'adapte au trafic en direct, à la météo, aux fenêtres de livraison et à la charge du véhicule — réduisant le temps de conduite total jusqu'à 22%.",
+        "tag": "Logistique"
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Histoires Clients",
+    "title": "Fait confiance par les leaders de flotte",
+    "titleHighlight": " dans le monde entier",
+    "testimonials": [
+      {
+        "name": "Carlos Mendez",
+        "title": "Directeur des Opérations de Flotte",
+        "company": "TransGlobal Logistics",
+        "quote": "MATELEMATICS a tout changé. Nous avons réduit les dépenses de carburant de 31% au cours du premier trimestre seulement. L'IA ne se contente pas de vous montrer les données — elle vous dit exactement quoi faire. Notre flotte de 240 véhicules fonctionne maintenant essentiellement toute seule.",
+        "metric": "31% d'économies de carburant"
+      },
+      {
+        "name": "Amara Diallo",
+        "title": "Directrice Générale",
+        "company": "SwiftRoute Delivery",
+        "quote": "Nous avons évalué 6 plateformes de gestion de flotte. Rien n'approche MATELEMATICS. La maintenance prédictive IA seule nous a sauvé deux pannes catastrophiques au cours du premier mois. Notre prime d'assurance a baissé de 18% après 6 mois de données de sécurité vérifiées.",
+        "metric": "18% de réduction d'assurance"
+      },
+      {
+        "name": "James Okonkwo",
+        "title": "Directeur des Transports et Infrastructures",
+        "company": "Autorité Métropolitaine de Lagos",
+        "quote": "Gérer une flotte gouvernementale de plus de 800 véhicules était un cauchemar. MATELEMATICS nous a donné une visibilité en temps réel, une responsabilité, et une amélioration de 40% des scores de comportement des conducteurs en 90 jours. C'est l'avenir de la gestion publique de flotte.",
+        "metric": "40% d'amélioration de sécurité"
+      }
+    ]
+  },
+  "industries": {
+    "badge": "Industries",
+    "title": "Conçu pour les flottes qui",
+    "titleHighlight": " ne peuvent pas se permettre d'échouer",
+    "description": "De 5 véhicules à 50 000 — MATELEMATICS s'adapte à toute taille de flotte dans tous les secteurs majeurs.",
+    "industries": [
+      {
+        "label": "Logistique et Livraison",
+        "desc": "Optimisation de flotte dernier kilomètre et longue distance à grande échelle."
+      },
+      {
+        "label": "Taxi et VTC",
+        "desc": "Notation des conducteurs, appariement d'itinéraires et sécurité des passagers."
+      },
+      {
+        "label": "Construction",
+        "desc": "Suivi d'équipements lourds et conformité des chantiers."
+      },
+      {
+        "label": "Flottes Gouvernementales",
+        "desc": "Responsabilité transparente et rapports d'utilisation d'actifs."
+      },
+      {
+        "label": "Sociétés de Location",
+        "desc": "Surveillance basée sur l'utilisation, géolocalisation et détection de dommages."
+      },
+      {
+        "label": "Livraison E-Commerce",
+        "desc": "Preuve de livraison, conformité SLA et suivi ETA client."
+      }
+    ]
+  },
+  "finalCTA": {
+    "badge": "Transformez Votre Flotte Aujourd'hui",
+    "title": "Arrêtez de gérer les flottes manuellement.",
+    "titleHighlight": "Commencez à les contrôler avec l'IA.",
+    "description": "Rejoignez plus de 1 200 entreprises qui ont remplacé la gestion manuelle de flotte par l'IA MATELEMATICS — économisant en moyenne",
+    "descriptionHighlight": "186 000 $ par an",
+    "bookDemo": "Réserver une Démo Gratuite",
+    "talkExpert": "Parler à un Expert",
+    "trustIndicators": [
+      "Aucune carte de crédit requise",
+      "Essai gratuit de 30 jours",
+      "Intégration dédiée",
+      "Support entreprise 24/7"
+    ]
   }
 }

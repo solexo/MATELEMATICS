@@ -1,5 +1,6 @@
 import { useRef, useState, useEffect } from 'react';
 import { motion, useInView } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import { ChevronRight, MessageCircle } from 'lucide-react';
 
 interface Vehicle {
@@ -19,6 +20,7 @@ function makeVehicles(n: number): Vehicle[] {
 }
 
 export default function FinalCTA() {
+  const { t } = useTranslation();
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-60px' });
   const [vehicles, setVehicles] = useState<Vehicle[]>(makeVehicles(14));
@@ -69,7 +71,7 @@ export default function FinalCTA() {
         >
           <span className="inline-flex items-center gap-2 glass rounded-full px-4 py-1.5 text-xs font-medium text-[#00ffcc] tracking-widest uppercase animate-neon-border">
             <span className="w-1.5 h-1.5 rounded-full bg-[#00ffcc] animate-pulse" />
-            Transform Your Fleet Today
+            {t('finalCTA.badge')}
           </span>
         </motion.div>
 
@@ -79,9 +81,9 @@ export default function FinalCTA() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="font-display text-5xl lg:text-6xl font-700 leading-[1.06] tracking-tight mb-6"
         >
-          <span className="text-white">Stop managing fleets manually.</span>
+          <span className="text-white">{t('finalCTA.title')}</span>
           <br />
-          <span className="gradient-text-blue">Start controlling them with AI.</span>
+          <span className="gradient-text-blue">{t('finalCTA.titleHighlight')}</span>
         </motion.h2>
 
         <motion.p
@@ -90,8 +92,8 @@ export default function FinalCTA() {
           transition={{ duration: 0.5, delay: 0.25 }}
           className="text-slate-400 text-lg mb-10 max-w-2xl mx-auto leading-relaxed"
         >
-          Join 1,200+ enterprises that replaced manual fleet management with MATELEMATICS AI — saving an average of{' '}
-          <span className="text-[#00ffcc] font-medium">$186,000 per year</span>.
+          {t('finalCTA.description')} {' '}
+          <span className="text-[#00ffcc] font-medium">{t('finalCTA.descriptionHighlight')}</span>.
         </motion.p>
 
         <motion.div
@@ -104,7 +106,7 @@ export default function FinalCTA() {
             href="#"
             className="group flex items-center justify-center gap-2 bg-gradient-to-r from-[#00d4ff] to-[#00b8d9] text-black font-600 px-8 py-4 rounded-xl text-base glow-blue hover:scale-105 transition-transform duration-200"
           >
-            Book Free Demo
+            {t('finalCTA.bookDemo')}
             <ChevronRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
           </a>
           <a
@@ -112,7 +114,7 @@ export default function FinalCTA() {
             className="group flex items-center justify-center gap-2 glass border border-[rgba(0,212,255,0.25)] text-slate-300 hover:text-white hover:border-[rgba(0,212,255,0.5)] font-medium px-8 py-4 rounded-xl text-base transition-all duration-200"
           >
             <MessageCircle className="w-5 h-5 text-[#00d4ff]" />
-            Talk to an Expert
+            {t('finalCTA.talkExpert')}
           </a>
         </motion.div>
 
@@ -123,8 +125,8 @@ export default function FinalCTA() {
           transition={{ duration: 0.5, delay: 0.5 }}
           className="flex flex-wrap justify-center gap-8 text-sm text-slate-500"
         >
-          {['No credit card required', 'Free 30-day trial', 'Dedicated onboarding', '24/7 enterprise support'].map(
-            (item) => (
+          {(t('finalCTA.trustIndicators', { returnObjects: true }) as string[]).map(
+            (item: string) => (
               <span key={item} className="flex items-center gap-2">
                 <span className="w-1 h-1 rounded-full bg-[#00d4ff]" />
                 {item}

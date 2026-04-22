@@ -1,47 +1,53 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import { Truck, Car, HardHat, Landmark, Key, Package } from 'lucide-react';
 
-const industries = [
-  {
-    icon: Truck,
-    label: 'Logistics & Delivery',
-    desc: 'Last-mile and long-haul fleet optimization at scale.',
-    color: '#00d4ff',
-  },
-  {
-    icon: Car,
-    label: 'Taxi & Ride-Hailing',
-    desc: 'Driver scoring, route matching, and passenger safety.',
-    color: '#00ffcc',
-  },
-  {
-    icon: HardHat,
-    label: 'Construction',
-    desc: 'Heavy equipment tracking and jobsite compliance.',
-    color: '#f59e0b',
-  },
-  {
-    icon: Landmark,
-    label: 'Government Fleets',
-    desc: 'Transparent accountability and asset utilization reporting.',
-    color: '#3b82f6',
-  },
-  {
-    icon: Key,
-    label: 'Rental Companies',
-    desc: 'Usage-based monitoring, geofencing, and damage detection.',
-    color: '#10b981',
-  },
-  {
-    icon: Package,
-    label: 'E-Commerce Delivery',
-    desc: 'Proof of delivery, SLA compliance, and customer ETA tracking.',
-    color: '#f43f5e',
-  },
-];
+function getIndustries(t: (key: string) => string, tObj: (key: string, options: any) => any) {
+  const translatedIndustries = tObj('industries.industries', { returnObjects: true }) as any[];
+  return [
+    {
+      icon: Truck,
+      label: translatedIndustries[0].label,
+      desc: translatedIndustries[0].desc,
+      color: '#00d4ff',
+    },
+    {
+      icon: Car,
+      label: translatedIndustries[1].label,
+      desc: translatedIndustries[1].desc,
+      color: '#00ffcc',
+    },
+    {
+      icon: HardHat,
+      label: translatedIndustries[2].label,
+      desc: translatedIndustries[2].desc,
+      color: '#f59e0b',
+    },
+    {
+      icon: Landmark,
+      label: translatedIndustries[3].label,
+      desc: translatedIndustries[3].desc,
+      color: '#3b82f6',
+    },
+    {
+      icon: Key,
+      label: translatedIndustries[4].label,
+      desc: translatedIndustries[4].desc,
+      color: '#10b981',
+    },
+    {
+      icon: Package,
+      label: translatedIndustries[5].label,
+      desc: translatedIndustries[5].desc,
+      color: '#f43f5e',
+    },
+  ];
+}
 
 export default function Industries() {
+  const { t } = useTranslation();
+  const industries = getIndustries(t, t);
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-60px' });
 
@@ -60,14 +66,14 @@ export default function Industries() {
           className="text-center mb-16"
         >
           <span className="inline-block text-[#00ffcc] text-xs font-medium tracking-[0.2em] uppercase mb-4">
-            Industries
+            {t('industries.badge')}
           </span>
           <h2 className="font-display text-4xl lg:text-5xl font-700 text-white tracking-tight mb-4">
-            Built for fleets that
-            <span className="gradient-text-blue"> can't afford to fail</span>
+            {t('industries.title')}
+            <span className="gradient-text-blue">{t('industries.titleHighlight')}</span>
           </h2>
           <p className="text-slate-400 max-w-lg mx-auto">
-            From 5 vehicles to 50,000 — MATELEMATICS scales to any fleet size across every major industry.
+            {t('industries.description')}
           </p>
         </motion.div>
 

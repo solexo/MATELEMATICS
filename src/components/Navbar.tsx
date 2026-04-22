@@ -112,6 +112,16 @@ export default function Navbar() {
                 {t(`navbar.nav.${link.key}`)}
               </a>
             ))}
+            <button
+              onClick={() => {
+                changeLanguage(i18n.language === 'en' ? 'fr' : 'en');
+                setMobileOpen(false);
+              }}
+              className="flex items-center justify-center gap-1.5 text-slate-300 hover:text-[#00d4ff] transition-colors font-medium px-3 py-2 rounded-lg"
+            >
+              <Globe className="w-4 h-4" />
+              <span className="text-xs uppercase">{i18n.language === 'en' ? 'FR' : 'EN'}</span>
+            </button>
             <a
               href="#cta"
               onClick={() => setMobileOpen(false)}

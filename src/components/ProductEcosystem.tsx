@@ -1,53 +1,59 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import { MapPin, Brain, Camera, Wrench, Fuel, Navigation } from 'lucide-react';
 
-const products = [
-  {
-    icon: MapPin,
-    title: 'AI GPS Fleet Tracking',
-    desc: 'Sub-meter accuracy with real-time position updates every second. AI detects unusual patterns, unauthorized stops, and route deviations instantly.',
-    color: '#00d4ff',
-    tag: 'Core',
-  },
-  {
-    icon: Brain,
-    title: 'Driver Behavior Intelligence',
-    desc: 'Machine learning models score every driver on acceleration, braking, cornering, and fatigue — triggering alerts before risk escalates.',
-    color: '#00ffcc',
-    tag: 'AI Powered',
-  },
-  {
-    icon: Camera,
-    title: 'Smart Dashcam System',
-    desc: 'HD in-cab and road-facing cameras with edge AI processing. Automatic incident tagging, driver distraction detection, and cloud evidence vault.',
-    color: '#3b82f6',
-    tag: 'Vision AI',
-  },
-  {
-    icon: Wrench,
-    title: 'Predictive Maintenance AI',
-    desc: 'Sensor fusion across OBD-II, CAN bus, and telemetry data predicts mechanical failures up to 30 days before they happen.',
-    color: '#f59e0b',
-    tag: 'Predictive',
-  },
-  {
-    icon: Fuel,
-    title: 'Fuel Optimization Engine',
-    desc: 'Real-time fuel consumption monitoring with AI anomaly detection. Identifies theft, excessive idling, and inefficient driving patterns.',
-    color: '#10b981',
-    tag: 'Savings',
-  },
-  {
-    icon: Navigation,
-    title: 'Route Intelligence System',
-    desc: 'Dynamic routing that adapts to live traffic, weather, delivery windows, and vehicle load — reducing total drive time by up to 22%.',
-    color: '#f43f5e',
-    tag: 'Logistics',
-  },
-];
+function getProducts(t: (key: string) => string, tObj: (key: string, options: any) => any) {
+  const translatedProducts = tObj('productEcosystem.products', { returnObjects: true }) as any[];
+  return [
+    {
+      icon: MapPin,
+      title: translatedProducts[0].title,
+      desc: translatedProducts[0].desc,
+      color: '#00d4ff',
+      tag: translatedProducts[0].tag,
+    },
+    {
+      icon: Brain,
+      title: translatedProducts[1].title,
+      desc: translatedProducts[1].desc,
+      color: '#00ffcc',
+      tag: translatedProducts[1].tag,
+    },
+    {
+      icon: Camera,
+      title: translatedProducts[2].title,
+      desc: translatedProducts[2].desc,
+      color: '#3b82f6',
+      tag: translatedProducts[2].tag,
+    },
+    {
+      icon: Wrench,
+      title: translatedProducts[3].title,
+      desc: translatedProducts[3].desc,
+      color: '#f59e0b',
+      tag: translatedProducts[3].tag,
+    },
+    {
+      icon: Fuel,
+      title: translatedProducts[4].title,
+      desc: translatedProducts[4].desc,
+      color: '#10b981',
+      tag: translatedProducts[4].tag,
+    },
+    {
+      icon: Navigation,
+      title: translatedProducts[5].title,
+      desc: translatedProducts[5].desc,
+      color: '#f43f5e',
+      tag: translatedProducts[5].tag,
+    },
+  ];
+}
 
 export default function ProductEcosystem() {
+  const { t } = useTranslation();
+  const products = getProducts(t, t);
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-60px' });
 
@@ -66,15 +72,15 @@ export default function ProductEcosystem() {
           className="text-center mb-16"
         >
           <span className="inline-block text-[#00ffcc] text-xs font-medium tracking-[0.2em] uppercase mb-4">
-            Platform Modules
+            {t('productEcosystem.badge')}
           </span>
           <h2 className="font-display text-4xl lg:text-5xl font-700 text-white tracking-tight mb-4">
-            A modular AI platform
+            {t('productEcosystem.title')}
             <br />
-            <span className="gradient-text-blue">built for enterprise fleets</span>
+            <span className="gradient-text-blue">{t('productEcosystem.titleHighlight')}</span>
           </h2>
           <p className="text-slate-400 max-w-xl mx-auto text-base">
-            Six deeply integrated intelligence modules that work independently or as a unified command layer.
+            {t('productEcosystem.description')}
           </p>
         </motion.div>
 

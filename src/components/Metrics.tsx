@@ -1,5 +1,6 @@
 import { useRef, useState, useEffect } from 'react';
 import { motion, useInView } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import { Fuel, ShieldAlert, MapPin, Zap } from 'lucide-react';
 
 interface Metric {
@@ -12,44 +13,46 @@ interface Metric {
   desc: string;
 }
 
-const metrics: Metric[] = [
-  {
-    icon: Fuel,
-    prefix: '',
-    value: 28,
-    suffix: '%',
-    label: 'Fuel Cost Reduced',
-    color: '#00ffcc',
-    desc: 'Average reduction across all MATELEMATICS fleets',
-  },
-  {
-    icon: ShieldAlert,
-    prefix: '',
-    value: 35,
-    suffix: '%',
-    label: 'Accident Reduction',
-    color: '#ef4444',
-    desc: 'Fewer incidents after 90 days on the platform',
-  },
-  {
-    icon: MapPin,
-    prefix: '',
-    value: 99.9,
-    suffix: '%',
-    label: 'Tracking Accuracy',
-    color: '#00d4ff',
-    desc: 'GPS + AI fusion positioning precision',
-  },
-  {
-    icon: Zap,
-    prefix: '+',
-    value: 42,
-    suffix: '%',
-    label: 'Efficiency Gain',
-    color: '#f59e0b',
-    desc: 'Overall operational efficiency improvement',
-  },
-];
+function getMetrics(t: (key: string) => string): Metric[] {
+  return [
+    {
+      icon: Fuel,
+      prefix: '',
+      value: 28,
+      suffix: '%',
+      label: t('metrics.fuelCostReduced.label'),
+      color: '#00ffcc',
+      desc: t('metrics.fuelCostReduced.desc'),
+    },
+    {
+      icon: ShieldAlert,
+      prefix: '',
+      value: 35,
+      suffix: '%',
+      label: t('metrics.accidentReduction.label'),
+      color: '#ef4444',
+      desc: t('metrics.accidentReduction.desc'),
+    },
+    {
+      icon: MapPin,
+      prefix: '',
+      value: 99.9,
+      suffix: '%',
+      label: t('metrics.trackingAccuracy.label'),
+      color: '#00d4ff',
+      desc: t('metrics.trackingAccuracy.desc'),
+    },
+    {
+      icon: Zap,
+      prefix: '+',
+      value: 42,
+      suffix: '%',
+      label: t('metrics.efficiencyGain.label'),
+      color: '#f59e0b',
+      desc: t('metrics.efficiencyGain.desc'),
+    },
+  ];
+}
 
 function useCounter(target: number, inView: boolean, duration = 2000) {
   const [count, setCount] = useState(0);
@@ -109,6 +112,8 @@ function MetricCard({ metric, inView, delay }: { metric: Metric; inView: boolean
 }
 
 export default function Metrics() {
+  const { t } = useTranslation();
+  const metrics = getMetrics(t);
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-80px' });
 
@@ -128,11 +133,11 @@ export default function Metrics() {
           className="text-center mb-16"
         >
           <span className="inline-block text-[#00d4ff] text-xs font-medium tracking-[0.2em] uppercase mb-4">
-            Proven Results
+            {t('metrics.badge')}
           </span>
           <h2 className="font-display text-4xl lg:text-5xl font-700 text-white tracking-tight">
-            Numbers that
-            <span className="gradient-text-blue"> change the business case</span>
+            {t('metrics.title')}
+            <span className="gradient-text-blue"> {t('metrics.titleHighlight')}</span>
           </h2>
         </motion.div>
 

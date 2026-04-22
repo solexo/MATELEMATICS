@@ -85,5 +85,161 @@
   "languages": {
     "en": "English",
     "fr": "Français"
+  },
+  "metrics": {
+    "badge": "Proven Results",
+    "title": "Numbers that",
+    "titleHighlight": "change the business case",
+    "fuelCostReduced": {
+      "label": "Fuel Cost Reduced",
+      "desc": "Average reduction across all MATELEMATICS fleets"
+    },
+    "accidentReduction": {
+      "label": "Accident Reduction",
+      "desc": "Fewer incidents after 90 days on the platform"
+    },
+    "trackingAccuracy": {
+      "label": "Tracking Accuracy",
+      "desc": "GPS + AI fusion positioning precision"
+    },
+    "efficiencyGain": {
+      "label": "Efficiency Gain",
+      "desc": "Overall operational efficiency improvement"
+    }
+  },
+  "valueProposition": {
+    "badge": "Why MATELEMATICS",
+    "title": "This is not tracking software.",
+    "titleHighlight": "This is AI controlling fleets.",
+    "stats": [
+      {
+        "headline": "Reduce fuel costs",
+        "highlight": "by up to 30%",
+        "body": "AI-driven route optimization and idle detection eliminate wasted fuel across your entire fleet, instantly."
+      },
+      {
+        "headline": "Prevent accidents",
+        "highlight": "before they happen",
+        "body": "Real-time driver behavior analysis and predictive alerts stop incidents before they reach the road."
+      },
+      {
+        "headline": "Track every vehicle",
+        "highlight": "with AI precision",
+        "body": "99.9% GPS accuracy with AI anomaly detection means you always know where your assets are and why."
+      }
+    ]
+  },
+  "productEcosystem": {
+    "badge": "Platform Modules",
+    "title": "A modular AI platform",
+    "titleHighlight": "built for enterprise fleets",
+    "description": "Six deeply integrated intelligence modules that work independently or as a unified command layer.",
+    "products": [
+      {
+        "title": "AI GPS Fleet Tracking",
+        "desc": "Sub-meter accuracy with real-time position updates every second. AI detects unusual patterns, unauthorized stops, and route deviations instantly.",
+        "tag": "Core"
+      },
+      {
+        "title": "Driver Behavior Intelligence",
+        "desc": "Machine learning models score every driver on acceleration, braking, cornering, and fatigue — triggering alerts before risk escalates.",
+        "tag": "AI Powered"
+      },
+      {
+        "title": "Smart Dashcam System",
+        "desc": "HD in-cab and road-facing cameras with edge AI processing. Automatic incident tagging, driver distraction detection, and cloud evidence vault.",
+        "tag": "Vision AI"
+      },
+      {
+        "title": "Predictive Maintenance AI",
+        "desc": "Sensor fusion across OBD-II, CAN bus, and telemetry data predicts mechanical failures up to 30 days before they happen.",
+        "tag": "Predictive"
+      },
+      {
+        "title": "Fuel Optimization Engine",
+        "desc": "Real-time fuel consumption monitoring with AI anomaly detection. Identifies theft, excessive idling, and inefficient driving patterns.",
+        "tag": "Savings"
+      },
+      {
+        "title": "Route Intelligence System",
+        "desc": "Dynamic routing that adapts to live traffic, weather, delivery windows, and vehicle load — reducing total drive time by up to 22%.",
+        "tag": "Logistics"
+      }
+    ]
+  },
+  "testimonials": {
+    "badge": "Customer Stories",
+    "title": "Trusted by fleet leaders",
+    "titleHighlight": " worldwide",
+    "testimonials": [
+      {
+        "name": "Carlos Mendez",
+        "title": "Head of Fleet Operations",
+        "company": "TransGlobal Logistics",
+        "quote": "MATELEMATICS changed everything. We reduced fuel spend by 31% in the first quarter alone. The AI doesn't just show you data — it tells you exactly what to do with it. Our fleet of 240 vehicles now basically runs itself.",
+        "metric": "31% fuel savings"
+      },
+      {
+        "name": "Amara Diallo",
+        "title": "Chief Executive Officer",
+        "company": "SwiftRoute Delivery",
+        "quote": "We evaluated 6 fleet management platforms. Nothing came close to MATELEMATICS. The predictive maintenance AI alone saved us two catastrophic breakdowns in month one. Our insurance premium dropped 18% after 6 months of verified safety data.",
+        "metric": "18% insurance reduction"
+      },
+      {
+        "name": "James Okonkwo",
+        "title": "Director of Transport & Infrastructure",
+        "company": "Lagos Metropolitan Authority",
+        "quote": "Managing a government fleet of 800+ vehicles used to be a nightmare. MATELEMATICS gave us real-time visibility, accountability, and a 40% improvement in driver behavior scores within 90 days. This is the future of public fleet management.",
+        "metric": "40% safety improvement"
+      }
+    ]
+  },
+  "industries": {
+    "badge": "Industries",
+    "title": "Built for fleets that",
+    "titleHighlight": " can't afford to fail",
+    "description": "From 5 vehicles to 50,000 — MATELEMATICS scales to any fleet size across every major industry.",
+    "industries": [
+      {
+        "label": "Logistics & Delivery",
+        "desc": "Last-mile and long-haul fleet optimization at scale."
+      },
+      {
+        "label": "Taxi & Ride-Hailing",
+        "desc": "Driver scoring, route matching, and passenger safety."
+      },
+      {
+        "label": "Construction",
+        "desc": "Heavy equipment tracking and jobsite compliance."
+      },
+      {
+        "label": "Government Fleets",
+        "desc": "Transparent accountability and asset utilization reporting."
+      },
+      {
+        "label": "Rental Companies",
+        "desc": "Usage-based monitoring, geofencing, and damage detection."
+      },
+      {
+        "label": "E-Commerce Delivery",
+        "desc": "Proof of delivery, SLA compliance, and customer ETA tracking."
+      }
+    ]
+  },
+  "finalCTA": {
+    "badge": "Transform Your Fleet Today",
+    "title": "Stop managing fleets manually.",
+    "titleHighlight": "Start controlling them with AI.",
+    "description": "Join 1,200+ enterprises that replaced manual fleet management with MATELEMATICS AI — saving an average of",
+    "descriptionHighlight": "$186,000 per year",
+    "bookDemo": "Book Free Demo",
+    "talkExpert": "Talk to an Expert",
+    "trustIndicators": [
+      "No credit card required",
+      "Free 30-day trial",
+      "Dedicated onboarding",
+      "24/7 enterprise support"
+    ]
   }
 }

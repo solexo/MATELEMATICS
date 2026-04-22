@@ -1,8 +1,11 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
+import { useTranslation } from 'react-i18next';
 import { Star, Quote } from 'lucide-react';
 
-const testimonials = [
+function getTestimonials(t: (key: string) => string, tObj: (key: string, options: any) => any) {
+  const translatedTestimonials = tObj('testimonials.testimonials', { returnObjects: true }) as any[];
+  return [
   {
     name: 'Carlos Mendez',
     title: 'Head of Fleet Operations',
@@ -33,9 +36,12 @@ const testimonials = [
     metric: '40% safety improvement',
     metricColor: '#f59e0b',
   },
-];
+  ];
+}
 
 export default function Testimonials() {
+  const { t } = useTranslation();
+  const testimonials = getTestimonials(t, t);
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: '-60px' });
 
@@ -53,11 +59,11 @@ export default function Testimonials() {
           className="text-center mb-16"
         >
           <span className="inline-block text-[#00d4ff] text-xs font-medium tracking-[0.2em] uppercase mb-4">
-            Customer Stories
+            {t('testimonials.badge')}
           </span>
           <h2 className="font-display text-4xl lg:text-5xl font-700 text-white tracking-tight">
-            Trusted by fleet leaders
-            <span className="gradient-text-blue"> worldwide</span>
+            {t('testimonials.title')}
+            <span className="gradient-text-blue">{t('testimonials.titleHighlight')}</span>
           </h2>
         </motion.div>
 
