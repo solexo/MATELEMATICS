@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "badge": "Intelligence de Flotte IA · En Direct",
+    "headline": {
+      "line1": "Toute votre flotte.",
+      "line2": "Contrôlée par IA",
+      "line3": "en temps réel."
+    },
+    "sub": "MATELEMATICS transforme chaque véhicule en source de données intelligente — suivi, prédiction et optimisation des opérations de flotte avec précision de niveau militaire.",
+    "cta": {
+      "requestDemo": "Demander une Démo",
+      "watchDashboard": "Voir le Tableau de Bord en Direct"
+    },
+    "trust": {
+      "fuelSavings": "30% d'Économies de Carburant",
+      "fewerAccidents": "35% Moins d'Accidents",
+      "uptime": "99,9% de Disponibilité"
+    },
+    "dashboard": {
+      "fleetCommand": "Commande de Flotte",
+      "aiControlCenter": "Centre de Contrôle IA",
+      "live": "EN DIRECT",
+      "active": "Actif",
+      "idle": "Inactif",
+      "alerts": "Alertes",
+      "liveTracking": "SUIVI EN DIRECT",
+      "avgSpeed": "VITESSE MOY",
+      "aiScore": "SCORE IA",
+      "notifications": {
+        "exceededSpeed": "Véhicule TRK-019 a dépassé la limite de vitesse",
+        "optimizedRoute": "IA a optimisé l'itinéraire pour 3 véhicules",
+        "fuelAnomaly": "Anomalie de carburant détectée — VAN-007",
+        "predictiveMaintenance": "Alerte de maintenance prédictive — TRK-042",
+        "aiRerouted": "IA a redirigé la livraison — économisant 18 min",
+        "driverFatigue": "Fatigue du conducteur détectée — CAR-015",
+        "geofenceBreach": "Violation de géofence — BUS-003",
+        "efficiencyUp": "Efficacité de flotte en hausse de 4% cette heure"
+      }
+    }
+  },
+  "navbar": {
+    "nav": {
+      "platform": "Plateforme",
+      "dashboard": "Tableau de Bord",
+      "howItWorks": "Comment Ça Marche",
+      "industries": "Industries",
+      "pricing": "Tarifs"
+    },
+    "signIn": "Se Connecter",
+    "requestDemo": "Demander une Démo"
+  },
+  "howItWorks": {
+    "badge": "Configuration Rapide",
+    "title": "Opérationnel en",
+    "titleHighlight": "3 étapes",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Installer l'appareil IoT",
+        "desc": "Branchez une unité matérielle MATELEMATICS dans le port OBD-II ou le bus CAN de n'importe quel véhicule. Zéro temps d'arrêt. Configuration en moins de 60 secondes par véhicule."
+      },
+      {
+        "step": "02",
+        "title": "Connexion au Cloud",
+        "desc": "Flux de données chiffrés vers les nœuds edge MATELEMATICS en temps réel. Chiffrement AES-256 de niveau militaire avec SLA de disponibilité à 99,99%."
+      },
+      {
+        "step": "03",
+        "title": "L'IA Commence l'Optimisation",
+        "desc": "Nos modèles IA analysent chaque point de données — prédisant les problèmes, routant intelligemment, notant les conducteurs et économisant de l'argent dès la première minute."
+      }
+    ]
+  },
+  "footer": {
+    "description": "Intelligence de flotte alimentée par IA qui transforme chaque véhicule en un actif intelligent et optimisé.",
+    "links": {
+      "Platforme": ["Suivi de Flotte", "Intelligence Conducteur", "IA Dashcam", "Maintenance Prédictive", "Moteur Carburant", "IA Itinéraire"],
+      "Entreprise": ["À Propos", "Carrières", "Kit Presse", "Sécurité", "Blog"],
+      "Ressources": ["Documentation", "Référence API", "Statut", "Partenaires", "Journal des Modifications"],
+      "Légal": ["Politique de Confidentialité", "Conditions d'Utilisation", "Politique des Cookies", "RGPD"]
+    },
+    "copyright": "© 2026 MATELEMATICS Inc. Tous droits réservés.",
+    "status": "Tous les systèmes opérationnels"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "badge": "AI Fleet Intelligence · Live",
+    "headline": {
+      "line1": "Your entire fleet.",
+      "line2": "Controlled by AI",
+      "line3": "in real time."
+    },
+    "sub": "MATELEMATICS transforms every vehicle into a smart data source — tracking, predicting, and optimizing fleet operations with military-grade precision.",
+    "cta": {
+      "requestDemo": "Request Demo",
+      "watchDashboard": "Watch Live Dashboard"
+    },
+    "trust": {
+      "fuelSavings": "30% Fuel Savings",
+      "fewerAccidents": "35% Fewer Accidents",
+      "uptime": "99.9% Uptime"
+    },
+    "dashboard": {
+      "fleetCommand": "Fleet Command",
+      "aiControlCenter": "AI Control Center",
+      "live": "LIVE",
+      "active": "Active",
+      "idle": "Idle",
+      "alerts": "Alerts",
+      "liveTracking": "LIVE TRACKING",
+      "avgSpeed": "AVG SPEED",
+      "aiScore": "AI SCORE",
+      "notifications": {
+        "exceededSpeed": "Vehicle TRK-019 exceeded speed limit",
+        "optimizedRoute": "AI optimized route for 3 vehicles",
+        "fuelAnomaly": "Fuel anomaly detected — VAN-007",
+        "predictiveMaintenance": "Predictive maintenance alert — TRK-042",
+        "aiRerouted": "AI rerouted delivery — saving 18 min",
+        "driverFatigue": "Driver fatigue detected — CAR-015",
+        "geofenceBreach": "Geofence breach — BUS-003",
+        "efficiencyUp": "Fleet efficiency up 4% this hour"
+      }
+    }
+  },
+  "navbar": {
+    "nav": {
+      "platform": "Platform",
+      "dashboard": "Dashboard",
+      "howItWorks": "How It Works",
+      "industries": "Industries",
+      "pricing": "Pricing"
+    },
+    "signIn": "Sign In",
+    "requestDemo": "Request Demo"
+  },
+  "howItWorks": {
+    "badge": "Quick Setup",
+    "title": "Up and running in",
+    "titleHighlight": "3 steps",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Install IoT Device",
+        "desc": "Plug a MATELEMATICS hardware unit into any vehicle's OBD-II port or CAN bus. Zero downtime. Setup in under 60 seconds per vehicle."
+      },
+      {
+        "step": "02",
+        "title": "Connect to Cloud",
+        "desc": "Encrypted data streams to MATELEMATICS edge nodes in real time. Military-grade AES-256 encryption with 99.99% uptime SLA."
+      },
+      {
+        "step": "03",
+        "title": "AI Starts Optimizing",
+        "desc": "Our AI models analyze every data point — predicting issues, routing intelligently, scoring drivers, and saving money from minute one."
+      }
+    ]
+  },
+  "footer": {
+    "description": "AI-powered fleet intelligence that transforms every vehicle into a smart, optimized asset.",
+    "links": {
+      "Platform": ["Fleet Tracking", "Driver Intelligence", "Dashcam AI", "Predictive Maintenance", "Fuel Engine", "Route AI"],
+      "Company": ["About", "Careers", "Press Kit", "Security", "Blog"],
+      "Resources": ["Documentation", "API Reference", "Status", "Partners", "Changelog"],
+      "Legal": ["Privacy Policy", "Terms of Service", "Cookie Policy", "GDPR"]
+    },
+    "copyright": "© 2026 MATELEMATICS Inc. All rights reserved.",
+    "status": "All systems operational"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français"
+  }
+}
